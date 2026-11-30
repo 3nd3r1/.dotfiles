@@ -12,7 +12,7 @@
 
     settings = {
       accessibility = {
-        font_scale = 1.2;
+        ui_scale = 1.2;
       };
 
       keybinds = {
@@ -73,6 +73,7 @@
           enabled = true;
           position = "top";
           thickness = 38;
+          font_scale = 1.2;
           margin_edge = 0;
           margin_ends = 0;
           radius = themeDetails.rounding;
