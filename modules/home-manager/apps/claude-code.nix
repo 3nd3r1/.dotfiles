@@ -30,6 +30,48 @@
       editorMode = "vim";
       remoteControlAtStartup = true;
       agentPushNotifEnabled = true;
+      hooks = {
+        UserPromptSubmit = [
+          {
+            hooks = [
+              {
+                type = "command";
+                command = "jeesh hook UserPromptSubmit";
+              }
+            ];
+          }
+        ];
+        PreToolUse = [
+          {
+            hooks = [
+              {
+                type = "command";
+                command = "jeesh hook PreToolUse";
+              }
+            ];
+          }
+        ];
+        Notification = [
+          {
+            hooks = [
+              {
+                type = "command";
+                command = "jeesh hook Notification --notify";
+              }
+            ];
+          }
+        ];
+        Stop = [
+          {
+            hooks = [
+              {
+                type = "command";
+                command = "jeesh hook Stop --notify";
+              }
+            ];
+          }
+        ];
+      };
     };
   };
 }

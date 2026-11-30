@@ -119,6 +119,9 @@ in
 
       # Detach from session
       bind d detach
+
+      # Agent console popup
+      bind a display-popup -E -w 90% -h 85% "jeesh"
     '';
   };
 }

@@ -31,6 +31,10 @@
       url = "github:numtide/llm-agents.nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    jeesh = {
+      url = "github:3nd3r1/jeesh";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -72,6 +76,7 @@
         "opencode"
         "antigravity-cli"
         "agent-deck"
+        "jeesh"
         "rofi"
         "obsidian"
         "karabiner"

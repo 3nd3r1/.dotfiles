@@ -274,6 +274,26 @@
         "type": "github"
       }
     },
+    "jeesh": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796050319,
+        "narHash": "sha256-0P8ADBLEo6pegWZ2mFiMJqPbDeNr4se7gwzdSg3exhU=",
+        "owner": "3nd3r1",
+        "repo": "jeesh",
+        "rev": "1a4c5b7bd42ea43a7839e0d2a8762b4995f8d936",
+        "type": "github"
+      },
+      "original": {
+        "owner": "3nd3r1",
+        "repo": "jeesh",
+        "type": "github"
+      }
+    },
     "lan-mouse": {
       "inputs": {
         "nixpkgs": [
@@ -406,6 +426,7 @@
       "inputs": {
         "git-hooks": "git-hooks",
         "home-manager": "home-manager",
+        "jeesh": "jeesh",
         "lan-mouse": "lan-mouse",
         "llm-agents": "llm-agents",
         "nix-index-database": "nix-index-database",
