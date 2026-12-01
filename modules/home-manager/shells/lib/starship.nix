@@ -38,9 +38,9 @@ in
       };
 
       character = {
-        success_symbol = "\\$ ";
-        error_symbol = "[\\$](bold red) ";
-        vimcmd_symbol = "[V](bold blue) ";
+        success_symbol = "\\$";
+        error_symbol = "[\\$](bold red)";
+        vimcmd_symbol = "[V](bold blue)";
       };
 
       git_branch = {
