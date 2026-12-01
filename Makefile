@@ -7,7 +7,12 @@ NH := $(if $(shell command -v nh),nh,$(NH_RUN))
 
 # Profile deployments
 bean:
-	$(NH) os switch . -H bean
+	@set -e; \
+	sudo -v; \
+	(while sudo -n true 2>/dev/null; do sleep 60; done) & \
+	keepalive=$$!; \
+	trap 'kill $$keepalive 2>/dev/null || true' EXIT INT TERM; \
+	$(NH) os switch . -H bean; \
 	$(NH) home switch . -c bean -b backup
 
 graff:
