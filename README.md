@@ -25,7 +25,7 @@ make bean
 make graff
 ```
 
-Other make targets: `make update`, `make format`, `make lint`.
+Other make targets: `make look`, `make update`, `make format`, `make lint`.
 
 ## profiles
 
