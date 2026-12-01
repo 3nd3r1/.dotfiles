@@ -1,6 +1,5 @@
 { inputs }:
 final: prev: {
-  agent-deck = inputs.llm-agents.packages.${prev.stdenv.hostPlatform.system}.agent-deck;
   jeesh = inputs.jeesh.packages.${prev.stdenv.hostPlatform.system}.jeesh;
   material-black-plum-suru-icons = final.callPackage ../pkgs/material-black-plum-suru-icons { };
   material-black-plum-be-colors = final.callPackage ../pkgs/material-black-plum-be-colors { };

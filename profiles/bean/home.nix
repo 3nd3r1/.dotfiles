@@ -15,7 +15,6 @@ in
     "${homeManagerModulesPath}/apps/claude-code.nix"
     "${homeManagerModulesPath}/apps/opencode.nix"
     "${homeManagerModulesPath}/apps/antigravity-cli.nix"
-    "${homeManagerModulesPath}/apps/agent-deck.nix"
     "${homeManagerModulesPath}/apps/jeesh.nix"
     "${homeManagerModulesPath}/apps/coolify.nix"
     "${homeManagerModulesPath}/apps/genmedia.nix"
