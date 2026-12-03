@@ -3,7 +3,7 @@
     enable = true;
     mutableSettings = true;
     context.AGENTS = ../../../config/agents/AGENTS.md;
-    skills = ../../../config/claude/skills;
+    skills = ../../../config/agents/skills;
     settings = {
       agentMode = "auto";
       enableTerminalSandbox = false;

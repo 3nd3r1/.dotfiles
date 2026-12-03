@@ -67,6 +67,7 @@
         "brave"
         "git"
         "ssh"
+        "agents"
         "codex"
         "claude-code"
         "opencode"

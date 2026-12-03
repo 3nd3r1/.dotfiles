@@ -3,7 +3,7 @@
     enable = true;
     mutableSettings = true;
     context = ../../../config/agents/AGENTS.md;
-    skills = ../../../config/claude/skills;
+    skills = ../../../config/agents/skills;
     settings = {
       attribution = {
         commit = "";
