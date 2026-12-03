@@ -105,15 +105,21 @@
       };
 
       dock.enabled = false;
-      widget.workspaces = {
-        type = "workspaces";
-        style = "regular";
-        show_labels = true;
-        capsule_radius = themeDetails.rounding;
-        monitors = [ "*" ];
-        focused_output_only = false;
-        hide_when_empty = false;
-        pill_scale = 1.0;
+      widget = {
+        clock = {
+          type = "clock";
+          format = "{:%d/%m %H:%M}";
+        };
+        workspaces = {
+          type = "workspaces";
+          style = "regular";
+          show_labels = true;
+          capsule_radius = themeDetails.rounding;
+          monitors = [ "*" ];
+          focused_output_only = false;
+          hide_when_empty = false;
+          pill_scale = 1.0;
+        };
       };
       wallpaper = {
         enabled = true;
