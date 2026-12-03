@@ -1,9 +1,29 @@
 {
+  pkgs,
   settings,
   themeDetails,
   ...
 }:
 {
+  home.packages = [ pkgs.ai-usagebar ];
+
+  xdg.configFile."ai-usagebar/config.toml".source =
+    (pkgs.formats.toml { }).generate "ai-usagebar-config.toml"
+      {
+        anthropic.enabled = true;
+        antigravity.enabled = true;
+        openai.enabled = false;
+        zai.enabled = false;
+        openrouter.enabled = false;
+      };
+
+  programs.antigravity-cli.settings.statusLine = {
+    type = "command";
+    command = "ai-usagebar antigravity ingest-statusline";
+    enabled = true;
+    stack_with_default = true;
+  };
+
   programs.noctalia = {
     enable = true;
     systemd.enable = true;
@@ -91,6 +111,7 @@
           start = [ "workspaces" ];
           center = [ ];
           end = [
+            "ai_usage"
             "cpu"
             "network"
             "bluetooth"
@@ -104,8 +125,21 @@
         };
       };
 
+      plugins = {
+        enabled = [ "felipeartur/ai-usagebar" ];
+      };
+
       dock.enabled = false;
       widget = {
+        ai_usage = {
+          type = "felipeartur/ai-usagebar:bar";
+          visualization = "gauge";
+          provider_limit = 2;
+          auto_providers = [
+            "anthropic"
+            "antigravity"
+          ];
+        };
         clock = {
           type = "clock";
           format = "{:%d/%m %H:%M}";
