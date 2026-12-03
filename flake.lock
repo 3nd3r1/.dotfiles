@@ -226,11 +226,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796131453,
-        "narHash": "sha256-iJvwF9itNY4hgc3r+Y8SqqXCw9i09K3xFguFqWYWNPc=",
+        "lastModified": 1796297527,
+        "narHash": "sha256-qhp/Q/9S5eZLy2K8KHDaDnBQeOEbKUCbfKfRfnNFKOU=",
         "owner": "3nd3r1",
         "repo": "jeesh",
-        "rev": "ba0a9d781134a94a981cdbd0fff9108378b4e64b",
+        "rev": "c11b9251063f7f341cf8f1595f33aead25c0cd2c",
         "type": "github"
       },
       "original": {
